@@ -80,7 +80,6 @@ markers:
   - {type: xml-element, offset: 83, content: '', id: KR2p0065_tls_001-bkkxmlele9, name: p, role: open, attrs: {source: 'SHANGBO.SHENZIYUEGONGJIAN 6.36.5 (STRIP 5) MACHENGYUAN 6: 276 TR. MARCO CABOARA'}}
   - {type: page-break, offset: 83, content: '', id: KR2p0065_tls_001-5a}
   - {type: 'tls:seg', offset: 83, content: '', id: KR2p0065_tls_001-5a.1}
-  - {type: substitution, offset: 85, original: 累, replacement: 纍, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-4527}}
   - {type: punctuation, offset: 88, content: ',', id: KR2p0065_tls_001-bkkpn42}
   - {type: 'tls:seg', offset: 88, content: '', id: KR2p0065_tls_001-5a.2}
   - {type: 'tls:seg', offset: 91, content: '', id: KR2p0065_tls_001-5a.3}
@@ -92,4 +91,4 @@ markers:
   - {type: punctuation, offset: 105, content: ']', id: KR2p0065_tls_001-bkkpn46}
   - {type: xml-element, offset: 105, content: '', id: KR2p0065_tls_001-bkkxmlele10, name: p, role: close, attrs: {source: 'SHANGBO.SHENZIYUEGONGJIAN 6.36.5 (STRIP 5) MACHENGYUAN 6: 276 TR. MARCO CABOARA'}}
   back: []
-hash: sha256:58ff61dade588a66ce40076160959d7d64ec5a3718188e6d2259a6cbb04f53ed
+hash: sha256:717a3b2ecd89e86e688276188572ca5372a0079fe1a7101af3955622e60b9393
